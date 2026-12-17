@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.apk
+
+# Klucz podpisu: NIGDY do repozytorium (trzymaj kopię zapasową!)
+keys/
+
+.claude/
+Thumbs.db
+.DS_Store

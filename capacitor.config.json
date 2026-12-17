@@ -1,0 +1,9 @@
+{
+  "appId": "pl.impostor.party",
+  "appName": "Impostor",
+  "webDir": "www",
+  "backgroundColor": "#120d24",
+  "android": {
+    "backgroundColor": "#120d24"
+  }
+}

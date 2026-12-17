@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "code": 1,
+  "notes": [
+    "Pierwsza wersja gry",
+    "15 kategorii i około 450 polskich słów",
+    "Podpowiedź dla impostora, timer dyskusji, głosowanie i punkty",
+    "Automatyczne sprawdzanie aktualizacji z GitHuba"
+  ]
+}
